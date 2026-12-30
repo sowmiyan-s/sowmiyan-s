@@ -7,10 +7,6 @@
   <img src="https://raw.githubusercontent.com/sowmiyan-s/sowmiyan-s/main/assets/hero-banner.svg" width="100%" alt="Sowmiyan S — AI &amp; Systems Engineer"/>
 </p>
 
-<!-- Subtitle / Typing Animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=1000&color=00F7FF&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=70&lines=⚡+AI+%26+LLM+Systems+Engineer+%E2%80%A2+Full-Stack+Developer;🚀+Building+production-grade+agentic+systems+%26+scalable+software" alt="Typing SVG"/>
-</p>
 
 <!-- Quick Action Badges -->
 <p align="center">
